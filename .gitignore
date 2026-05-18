@@ -1,0 +1,71 @@
+# ============================================================
+# Root .gitignore — global safety net untuk project Sistem KRS
+# Sub-folder backend/ dan frontend/ punya .gitignore sendiri;
+# file ini menjamin pattern penting tetap ter-exclude di mana pun.
+# ============================================================
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build artifacts
+dist/
+build/
+**/dist/
+**/build/
+
+# Environment variables — JANGAN PERNAH di-commit
+.env
+.env.local
+.env.production
+.env.development
+.env.*.local
+**/.env
+**/.env.local
+**/.env.production
+**/.env.development
+**/.env.*.local
+
+# Credentials / secrets (token, password, JWT secret, dsb.)
+*.pem
+*.key
+*.cert
+secrets.json
+credentials.json
+
+# Claude Code local settings (berisi token/permissions lokal — JANGAN di-commit)
+.claude/
+**/.claude/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+
+# OS files
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Deployment
+.netlify/
+**/.netlify/
+.vercel/
+
+# Test / coverage
+coverage/
+.nyc_output/
+
+# Cache
+.cache/
+.vite/
+.parcel-cache/
